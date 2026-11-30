@@ -1,6 +1,6 @@
 ### Hi 👋
 
-- I’m a postdoctoral researcher at TurkuNLP language technology group
+- I’m a university lecturer at TurkuNLP language technology group
 
 <!--
 **jmnybl/jmnybl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
